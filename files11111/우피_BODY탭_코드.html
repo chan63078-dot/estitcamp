@@ -1,0 +1,143 @@
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+#est-wrap{font-family:'Noto Sans KR',sans-serif;background:#fff;color:#1a1a1a}
+nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(8px);border-bottom:1px solid #e8e8e8;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:60px}
+.nav-logo{font-size:15px;font-weight:900;color:#1E3A8A}
+.nav-links{display:flex;gap:28px}
+.nav-links a{font-size:13px;color:#555;text-decoration:none;font-weight:500}
+.nav-cta{background:#2563EB;color:#fff;border:none;border-radius:6px;padding:8px 18px;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none}
+.hero{background:linear-gradient(135deg,#0F172A 0%,#1E3A8A 60%,#2563EB 100%);color:#fff;padding:72px 40px 80px;text-align:center}
+.hero-badge{display:inline-block;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:20px;padding:5px 16px;font-size:12px;font-weight:600;margin-bottom:20px}
+.hero h1{font-size:36px;font-weight:900;line-height:1.25;margin-bottom:14px;letter-spacing:-0.5px}
+.hero p{font-size:15px;opacity:0.8;margin-bottom:32px;line-height:1.7}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn-w{background:#fff;color:#1E3A8A;border-radius:8px;padding:13px 28px;font-size:14px;font-weight:700;text-decoration:none;display:inline-block}
+.btn-k{background:#FEE500;color:#3A1D1D;border-radius:8px;padding:13px 28px;font-size:14px;font-weight:700;text-decoration:none;display:inline-block}
+.bbar{display:flex;justify-content:center;border-bottom:1px solid #e8e8e8;background:#F8FAFC}
+.bi{padding:18px 32px;text-align:center;border-right:1px solid #e8e8e8}
+.bi:last-child{border-right:none}
+.bn{font-size:20px;font-weight:900;color:#2563EB}
+.bl{font-size:11px;color:#888;margin-top:2px}
+.sec{max-width:880px;margin:0 auto;padding:56px 24px}
+.sh{margin-bottom:28px}
+.stag{display:inline-block;background:#EFF6FF;color:#2563EB;border-radius:4px;padding:4px 10px;font-size:11px;font-weight:700;margin-bottom:8px}
+.sh h2{font-size:20px;font-weight:900}
+.sh p{font-size:13px;color:#888;margin-top:4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{border:1px solid #E8EDF3;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:block;transition:transform 0.18s,box-shadow 0.18s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.1)}
+.ci{width:100%;height:168px;object-fit:cover;display:block}
+.cb{padding:14px 16px 16px}
+.ct{font-size:14px;font-weight:800;color:#1a1a1a;margin-bottom:5px;line-height:1.3}
+.cp{display:flex;align-items:center;gap:4px;font-size:11px;color:#888;margin-bottom:10px}
+.cp span{color:#2563EB;font-weight:600}
+.cf{display:flex;align-items:center;justify-content:space-between}
+.cg{font-size:12px;font-weight:700;color:#2563EB}
+.bdg{font-size:10px;font-weight:700;padding:3px 8px;border-radius:10px}
+.br{background:#FFF0F0;color:#E53E3E}
+.bb{background:#F0F7FF;color:#2563EB}
+.divbg{background:#F8FAFC;border-top:1px solid #E8EDF3;border-bottom:1px solid #E8EDF3}
+.cta{max-width:880px;margin:0 auto;padding:56px 24px;text-align:center}
+.cta h2{font-size:22px;font-weight:900;margin-bottom:8px}
+.cta p{font-size:14px;color:#888;margin-bottom:28px}
+.ctab{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cb1{background:#2563EB;color:#fff;border-radius:8px;padding:14px 32px;font-size:14px;font-weight:700;text-decoration:none;display:inline-block}
+.cb2{background:#FEE500;color:#3A1D1D;border-radius:8px;padding:14px 32px;font-size:14px;font-weight:700;text-decoration:none;display:inline-block}
+footer{background:#1a1a1a;color:#aaa;padding:32px 40px;text-align:center;font-size:12px;line-height:1.8}
+footer a{color:#aaa;text-decoration:none}
+footer strong{color:#fff;font-weight:700}
+.fb{position:fixed;bottom:28px;right:28px;background:#FEE500;color:#3A1D1D;border-radius:50px;padding:13px 22px;font-size:13px;font-weight:800;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,0.18);display:flex;align-items:center;gap:6px;z-index:999}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.bbar{flex-wrap:wrap}.hero h1{font-size:26px}nav{padding:0 20px}.sec{padding:40px 16px}}
+</style>
+
+<div id="est-wrap">
+<nav>
+  <div class="nav-logo">🏫 이스트 캠프</div>
+  <div class="nav-links">
+    <a href="#ai">AI트랙</a>
+    <a href="#sec">정보보안</a>
+    <a href="#con">상담신청</a>
+  </div>
+  <a class="nav-cta" href="https://open.kakao.com/o/s7Yktf7h" target="_blank">💬 무료 상담</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge">K-Digital Training · 국비지원 과정</div>
+  <h1>실무기반 IT취업<br>부트캠프 이스트 캠프</h1>
+  <p>내일배움카드로 최대 전액 지원 · 매달 훈련수당 최대 30만원<br>실무 전문가의 밀착 케어로 취업까지</p>
+  <div class="hero-btns">
+    <a class="btn-w" href="#ai">📚 과정 보기</a>
+    <a class="btn-k" href="https://open.kakao.com/o/s7Yktf7h" target="_blank">💬 카카오톡 상담</a>
+  </div>
+</div>
+
+<div class="bbar">
+  <div class="bi"><div class="bn">0원</div><div class="bl">국비지원 수강료</div></div>
+  <div class="bi"><div class="bn">30만원</div><div class="bl">월 훈련수당</div></div>
+  <div class="bi"><div class="bn">800시간</div><div class="bl">AI 과정 훈련시간</div></div>
+  <div class="bi"><div class="bn">053-243-5940</div><div class="bl">대구지점 상담전화</div></div>
+</div>
+
+<div class="sec" id="ai">
+  <div class="sh">
+    <div class="stag">🤖 AI TRACK</div>
+    <h2>AI트랙 (온/오프라인 혼합 과정)</h2>
+    <p>자부담 50만원 · 매달 훈련수당 최대 30만원 지급</p>
+  </div>
+  <div class="grid">
+    <a class="card" href="#" target="_blank">
+      <img class="ci" src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=440&h=168&fit=crop&q=80" alt="AI 휴먼 6기">
+      <div class="cb"><div class="ct">[이스트캠프] AI 휴먼 6기<br><small style="font-weight:500;color:#888">멀티모달 · TTS · STT · RAG</small></div><div class="cp">모집기간 <span>~2026.10.23(금)</span></div><div class="cf"><span class="cg">바로가기 >></span><span class="bdg bb">운영중</span></div></div>
+    </a>
+    <a class="card" href="#" target="_blank">
+      <img class="ci" src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=440&h=168&fit=crop&q=80" alt="AI 퀀트 4기">
+      <div class="cb"><div class="ct">[이스트캠프] AI 퀀트 4기<br><small style="font-weight:500;color:#888">금융 · 인공지능 융합</small></div><div class="cp">모집기간 <span>~2026.10.23(금)</span></div><div class="cf"><span class="cg">바로가기 >></span><span class="bdg bb">운영중</span></div></div>
+    </a>
+    <a class="card" href="#" target="_blank">
+      <img class="ci" src="https://images.unsplash.com/photo-1686191128892-3b37add4c844?w=440&h=168&fit=crop&q=80" alt="AI 휴먼 7기">
+      <div class="cb"><div class="ct">[이스트캠프] AI 휴먼 7기<br><small style="font-weight:500;color:#888">멀티모달 · TTS · STT · RAG</small></div><div class="cp">모집기간 <span>~2026.12.09(수)</span></div><div class="cf"><span class="cg">바로가기 >></span><span class="bdg bb">운영중</span></div></div>
+    </a>
+    <a class="card" href="#" target="_blank">
+      <img class="ci" src="https://images.unsplash.com/photo-1535320903710-d993d3d77d29?w=440&h=168&fit=crop&q=80" alt="AI 퀀트 5기">
+      <div class="cb"><div class="ct">[이스트캠프] AI 퀀트 5기<br><small style="font-weight:500;color:#888">금융 · 인공지능 융합</small></div><div class="cp">모집기간 <span>~2026.12.29(화)</span></div><div class="cf"><span class="cg">바로가기 >></span><span class="bdg bb">운영중</span></div></div>
+    </a>
+  </div>
+</div>
+
+<div class="divbg">
+<div class="sec" id="sec">
+  <div class="sh">
+    <div class="stag">🛡 SECURITY TRACK</div>
+    <h2>정보보안 (100% 온라인 전국형 과정)</h2>
+    <p>자부담 50만원 · 100% 비대면 수업</p>
+  </div>
+  <div class="grid">
+    <a class="card" href="#" target="_blank">
+      <img class="ci" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=440&h=168&fit=crop&q=80" alt="보안 13기">
+      <div class="cb"><div class="ct">[이스트캠프] 가디언즈 인프라보안 13기<br><small style="font-weight:500;color:#888">정보보호 및 보안 인프라 운영 관리</small></div><div class="cp">모집기간 <span>~2026.10.23(금)</span></div><div class="cf"><span class="cg">바로가기 >></span><span class="bdg br">🔴 모집중</span></div></div>
+    </a>
+    <a class="card" href="#" target="_blank">
+      <img class="ci" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=440&h=168&fit=crop&q=80" alt="보안 15기">
+      <div class="cb"><div class="ct">[이스트캠프] 가디언즈 인프라보안 15기<br><small style="font-weight:500;color:#888">정보보호 및 보안 인프라 운영 관리</small></div><div class="cp">모집기간 <span>~2026.12.03(목)</span></div><div class="cf"><span class="cg">바로가기 >></span><span class="bdg bb">운영중</span></div></div>
+    </a>
+  </div>
+</div>
+</div>
+
+<div class="cta" id="con">
+  <h2>과정에 관심이 생기셨나요? 🙋</h2>
+  <p>지금 바로 무료 상담을 신청하세요. 평일 09:00 ~ 18:00 운영</p>
+  <div class="ctab">
+    <a class="cb2" href="https://open.kakao.com/o/s7Yktf7h" target="_blank">💬 카카오톡으로 상담하기</a>
+    <a class="cb1" href="tel:053-243-5940">📞 053-243-5940</a>
+  </div>
+</div>
+
+<footer>
+  <strong>한국IT아카데미 대구지점</strong><br>
+  📍 대구광역시 · 053-243-5940 · 평일 09:00~18:00<br>
+  <a href="https://open.kakao.com/o/s7Yktf7h">💬 카카오톡 채널</a> &nbsp;·&nbsp; <a href="https://estitcamp.oopy.io">🔗 홈페이지</a>
+</footer>
+</div>
+
+<a class="fb" href="https://open.kakao.com/o/s7Yktf7h" target="_blank">💬 무료 상담</a>
